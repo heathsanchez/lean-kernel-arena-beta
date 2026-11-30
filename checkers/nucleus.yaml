@@ -9,12 +9,16 @@ description: |
   and the pinned renovated quotient package from source declarations.
   Bounded universe comparison uses exhaustive zero/positive partitions;
   checked Nat literal and source-derived eta support remain conservative.
+  Uniform recursive telescopes and family-only streams are checked from
+  source. Membership compares resolved Lean names, not raw export IDs;
+  the bounded native admission route can identify semantically equal name
+  encodings while preserving distinct prefixes and name constructors.
   Unsupported declarations or conversions are declined. The launcher
   rejects witnessed invalid Unicode encodings and inconsistent inductive
   block membership, explicitly declines inputs larger than 10 MiB, and
   passes all other bytes unchanged to the independent checker. It consults
   no external checker at runtime. Full Mathlib acceptance is not established.
-version: "beta-2026-12-01-frontier"
+version: "beta-2026-12-01-distinction"
 language: rust
 threads: 1
 timeout: 120
@@ -24,8 +28,8 @@ declines:
   - perf/grind-ring-5
   - perf/gf3-matrix-product
 url: https://github.com/metalogiclabs/nucleus
-ref: research/renovation-frontier-qualified-20261201
-rev: a432781c2c200d51850e91f364b51f7ff34ea0f9
+ref: research/renovation-consequential-qualified-20261201
+rev: ea3b8747bd53ae564ceed0984cfe26531180dd31
 build: |
   cargo build --locked --release --features diagnostics
 run: |
