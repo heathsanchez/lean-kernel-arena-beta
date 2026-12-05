@@ -29,7 +29,7 @@ description: |
   block membership, explicitly declines inputs larger than 10 MiB, and
   passes all other bytes unchanged to the independent checker. It consults
   no external checker at runtime. Full Mathlib acceptance is not established.
-version: "beta-2026-12-05-identity-scope"
+version: "beta-2026-12-05-combined"
 language: rust
 threads: 1
 timeout: 120
@@ -39,8 +39,8 @@ declines:
   - perf/grind-ring-5
   - perf/gf3-matrix-product
 url: https://github.com/metalogiclabs/nucleus
-ref: research/arena-identity-scope-receiver-compose-20261205
-rev: 938e16a4cd2c0b19e5a576e6d868efaefd9b35a3
+ref: research/combined-compatibility-20261205
+rev: ae088a86a40fcd7ad20e9cc2fed8c7c24e8a5da7
 build: |
   cargo build --locked --release --features diagnostics
 run: |
